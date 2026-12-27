@@ -12,6 +12,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   now get `org.freedesktop.Sdk.Extension.llvm22` auto-injected (the 26.08 SDK ships LLVM 22).
 - Foreign deps registry: `powersync` 2.6.0 (prebuilt `libpowersync_core` x64/arm64 from
   `powersync-sqlite-core` v0.5.4).
+- Foreign deps registry: `sqlite3` 3.9.4 (prebuilt `libsqlite3` x64/arm64 from `sqlite3-3.9.4`).
+  Without it the `sqlite3` build hook tried to download the library inside the network-less
+  build sandbox and failed.
 - **Flutter SDK module for 3.50.3** — pre-built `flutter-sdk-3.50.3.json` added to
   `modules/flutter-sdk/`.
 - **Flutter SDK module for 3.50.2** — pre-built `flutter-sdk-3.50.2.json` added to
