@@ -6,7 +6,7 @@ rust:
   version: 1.88.0
   rustup-path: /var/lib/rustup
 
-foreign-deps-ref: f95beb503124c18907791a791e9662d1826c3b64
+foreign-deps-ref: 54df53574037c8937982740c502f9571402d26fb
 
 repo-url: https://github.com/o-murphy/flutpak.git
 
