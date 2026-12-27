@@ -963,6 +963,32 @@
                     }
                 ]
             }
+        },
+        "3.9.4": {
+            "manifest": {
+                "sources": [
+                    {
+                        "type": "file",
+                        "only-arches": [
+                            "x86_64"
+                        ],
+                        "url": "https://github.com/simolus3/sqlite3.dart/releases/download/sqlite3-3.9.4/libsqlite3.x64.linux.so",
+                        "sha256": "502460c7ae190eb70d4603687df32ebc007dc3dfacdc1c251aa52500e311ee95",
+                        "dest": "$APP/.dart_tool/hooks_runner/shared/sqlite3/build/download-502460c7",
+                        "dest-filename": "libsqlite3.so"
+                    },
+                    {
+                        "type": "file",
+                        "only-arches": [
+                            "aarch64"
+                        ],
+                        "url": "https://github.com/simolus3/sqlite3.dart/releases/download/sqlite3-3.9.4/libsqlite3.arm64.linux.so",
+                        "sha256": "7b7e6a10e69f4bda948d9d0810c2095b126e723e18b898d557675ac3718122f4",
+                        "dest": "$APP/.dart_tool/hooks_runner/shared/sqlite3/build/download-7b7e6a10",
+                        "dest-filename": "libsqlite3.so"
+                    }
+                ]
+            }
         }
     },
     "sqlite3_flutter_libs": {
